@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sasta Adda Gurgaon | General Store</title>
+
+<style>
+:root {
+  --green: #146c43;
+  --green2: #198754;
+  --ink: #17231c;
+  --muted: #68756d;
+  --cream: #f6faf5;
+  --line: #e5eee7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: var(--ink);
+}
+
+a { text-decoration: none; color: inherit; }
+
+.top {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 9px;
+  font-size: 13px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 21px;
+  color: var(--green);
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: var(--green);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover { color: var(--green2); }
+
+.call {
+  background: var(--green);
+  color: white;
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.hero {
+  background: linear-gradient(110deg,#eaf6ec,#f8fbf4);
+  padding: 58px 20px;
+}
+
+.hero-in {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.eyebrow {
+  color: var(--green2);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(34px,5vw,57px);
+  line-height: 1.08;
+  margin: 14px 0;
+  color: #183b29;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #5b6a60;
+}
+
+.hero-img {
+  height: 330px;
+  border-radius: 25px;
+  background: url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85") center/cover;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 19px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.primary {
+  background: var(--green);
+  color: white;
+}
+
+.secondary {
+  background: white;
+  color: var(--green);
+  border: 1px solid #cbded0;
+}
+
+.wrap {
+  max-width: 1180px;
+  margin: auto;
+  padding: 55px 20px;
+}
+
+.section-head { margin-bottom: 25px; }
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #1c3827;
+}
+
+.sub { color: var(--muted); }
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 14px;
+}
+
+.cat {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 18px 10px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.cat span {
+  display: block;
+  font-size: 30px;
+  margin-bottom: 9px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 17px;
+}
+
+.product {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  background: #f1f5f1;
+}
+
+.pbody { padding: 13px; }
+
+.product h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.product p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.enquire {
+  display: block;
+  text-align: center;
+  background: #eaf6ec;
+  color: var(--green);
+  font-weight: 800;
+  padding: 9px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.banner {
+  background: var(--green);
+  color: white;
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.banner h2 { color: white; }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.info {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.info b {
+  display: block;
+  margin: 8px 0;
+}
+
+.info p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer {
+  background: #102d1e;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+footer p {
+  color: #bfd4c4;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: #20b65a;
+  color: white;
+  padding: 14px 17px;
+  border-radius: 50px;
+  font-weight: 800;
+  z-index: 15;
+}
+
+@media(max-width:850px) {
+  nav { display: none; }
+  .hero-in { grid-template-columns: 1fr; }
+  .hero-img { height: 240px; }
+  .categories { grid-template-columns: repeat(3,1fr); }
+  .products { grid-template-columns: repeat(3,1fr); }
+}
+
+@media(max-width:520px) {
+  .hero { padding: 38px 17px; }
+  .wrap { padding: 40px 15px; }
+  .categories { gap: 9px; }
+  .cat { font-size: 12px; }
+  .products { grid-template-columns: repeat(2,1fr); gap: 11px; }
+  .product img { height: 125px; }
+  .info-grid { grid-template-columns: 1fr; }
+  .banner { display: block; padding: 23px; }
+  h2 { font-size: 25px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+आपकी रोज़मर्रा की ज़रूरतों का भरोसेमंद ठिकाना · Sector 12, Gurugram
+</div>
+
+<header>
+<div class="nav">
+
+<a class="brand" href="#">
+<span class="logo">🛒</span>
+<span>Sasta Adda<br>
+<small style="font-size:11px;color:#758278">GURGAON</small>
+</span>
+</a>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="call" href="tel:+918448337843">☎ Call Now</a>
+
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-in">
+
+<div>
+<div class="eyebrow">Welcome to Sasta Adda Gurgaon</div>
+
+<h1>
+हर दिन की खरीदारी,<br>
+अब और भी आसान!
+</h1>
+
+<p>
+Grocery से लेकर Daily Needs तक,
+अपनी ज़रूरत का सामान एक ही जगह देखें।
+प्रोडक्ट की जानकारी और उपलब्धता के लिए
+हमें कॉल या WhatsApp करें।
+</p>
+
+<div class="actions">
+<a class="btn primary" href="#products">Products देखें</a>
+
+<a class="btn secondary"
+href="https://wa.me/918448337843"
+target="_blank">
+WhatsApp Enquiry
+</a>
+</div>
+</div>
+
+<div class="hero-img"></div>
+
+</div>
+</section>
+
+<section class="wrap" id="categories">
+
+<div class="section-head">
+<h2>हमारी Categories</h2>
+<p class="sub">आपकी रोज़मर्रा की ज़रूरतों के लिए</p>
+</div>
+
+<div class="categories">
+
+<div class="cat"><span>🥫</span>Grocery</div>
+<div class="cat"><span>🍪</span>Snacks & Beverages</div>
+<div class="cat"><span>🧴</span>Personal Care</div>
+<div class="cat"><span>🧹</span>Household Items</div>
+<div class="cat"><span>🧼</span>Daily Needs</div>
+<div class="cat"><span>🏠</span>Home Essentials</div>
+
+</div>
+</section>
+
+<section class="wrap" id="products"
+style="background:#fbfdfb;max-width:none">
+
+<div style="max-width:1180px;margin:auto">
+
+<div class="section-head">
+<h2>Popular Products</h2>
+<p class="sub">
+उपलब्धता और कीमत जानने के लिए Enquiry करें
+</p>
+</div>
+
+<div class="products" id="productGrid"></div>
+
+</div>
+</section>
+
+<section class="wrap">
+<div class="banner">
+
+<div>
+<h2>अपनी Shopping Enquiry अभी भेजें!</h2>
+<p>किसी भी सामान की उपलब्धता के लिए WhatsApp करें।</p>
+</div>
+
+<a class="btn secondary"
+href="https://wa.me/918448337843"
+target="_blank">
+WhatsApp करें
+</a>
+
+</div>
+</section>
+
+<section class="wrap" id="about">
+
+<div class="section-head">
+<h2>Sasta Adda के बारे में</h2>
+<p class="sub">आपकी सुविधा, हमारी प्राथमिकता</p>
+</div>
+
+<p style="color:#5e6c62;line-height:1.8">
+Sasta Adda Gurgaon, Sector 12 में स्थित एक General Store है।
+यहाँ आप Grocery, Snacks, Personal Care और Household Items
+जैसी रोज़मर्रा की ज़रूरतों के सामान के बारे में जानकारी प्राप्त कर सकते हैं।
+</p>
+
+</section>
+
+<section class="wrap" id="contact">
+
+<div class="section-head">
+<h2>Contact & Location</h2>
+<p class="sub">हमसे संपर्क करें या दुकान तक पहुँचें</p>
+</div>
+
+<div class="info-grid">
+
+<div class="info">
+<span>📍</span>
+<b>Store Location</b>
+<p>Sector 12, Gurugram, Haryana, India</p>
+<a style="color:#146c43;font-weight:bold"
+href="https://www.google.com/maps/search/?api=1&query=Sasta+Adda+Gurgaon+Sector+12+Gurugram"
+target="_blank">
+Google Maps पर देखें ↗
+</a>
+</div>
+
+<div class="info">
+<span>📞</span>
+<b>Phone Number</b>
+<p>+91 84483 37843</p>
+<a style="color:#146c43;font-weight:bold"
+href="tel:+918448337843">
+अभी Call करें ↗
+</a>
+</div>
+
+<div class="info">
+<span>💬</span>
+<b>WhatsApp Enquiry</b>
+<p>Products और availability की जानकारी पाएँ।</p>
+<a style="color:#146c43;font-weight:bold"
+href="https://wa.me/918448337843"
+target="_blank">
+WhatsApp पर बात करें ↗
+</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h2 style="color:white">🛒 Sasta Adda Gurgaon</h2>
+<p>Sector 12, Gurugram · +91 84483 37843</p>
+<p>© 2026 Sasta Adda Gurgaon. All rights reserved.</p>
+</footer>
+
+<a class="float"
+href="https://wa.me/918448337843"
+target="_blank">
+WhatsApp
+</a>
+
+<script>
+const items = [
+["Aashirvaad Atta","Grocery","photo-1604908176997-125f25cc6f3d"],
+["Basmati Rice","Grocery","photo-1586201375761-83865001e31c"],
+["Toor Dal","Grocery","photo-1515543904379-3d757anej"],
+["Cooking Oil","Grocery","photo-1474979266404-7eaacbcd87c5"],
+["Sugar","Grocery","photo-1581441363689-1f3c3c414635"],
+["Tea","Beverages","photo-1544787219-7f47uelo"],
+["Coffee","Beverages","photo-1558961363-fa8fdf82db35"],
+["Biscuits","Snacks","photo-1558961363-fa8fdf82db35"],
+["Chips","Snacks","photo-1566478989037-eec170784d0b"],
+["Juice","Beverages","photo-1622597467836-f3285f2131b8"],
+["Bath Soap","Personal Care","photo-1600857544200-b2f666a9a2ec"],
+["Shampoo","Personal Care","photo-1608248543803-ba4f8c70ae0b"],
+["Toothpaste","Personal Care","photo-1609840114035-3c981b782dfe"],
+["Toothbrush","Personal Care","photo-1609840114035-3c981b782dfe"],
+["Hair Oil","Personal Care","photo-1608571423902-eed4a5ad8108"],
+["Detergent","Household","photo-1585421514284-efb74c2b69ba"],
+["Dishwash Bar","Household","photo-1583947215259-38e31be8751f"],
+["Floor Cleaner","Household","photo-1585421514738-01798e348b17"],
+["Tissue Paper","Household","photo-1584556812952-905ffd0c611a"],
+["Garbage Bags","Household","photo-1611284446314-60a58ac0deb9"],
+["Handwash","Daily Needs","photo-1600857544200-b2f666a9a2ec"],
+["Sanitizer","Daily Needs","photo-1584744982491-665216d95f8b"],
+["Milk","Daily Needs","photo-1563636619-e9143da7973b"],
+["Bread","Daily Needs","photo-1509440159596-0249088772ff"],
+["Eggs","Daily Needs","photo-1518569656558-1f25e69d93d7"],
+["Storage Container","Home Essentials","photo-1589365278144-c9e705f843ba"],
+["Kitchen Sponge","Home Essentials","photo-1583947215259-38e31be8751f"],
+["Aluminium Foil","Home Essentials","photo-1606787366850-de6330128bfc"],
+["Matchbox","Daily Needs","photo-1603905179139-d2b6f6a3c4f4"],
+["Water Bottle","Home Essentials","photo-1602143407151-7111542de6e8"]
+];
+
+const grid = document.getElementById("productGrid");
+
+items.forEach(([name,category,image]) => {
+
+const card = document.createElement("article");
+card.className = "product";
+
+const img = document.createElement("img");
+img.loading = "lazy";
+img.alt = name;
+img.src = `https://images.unsplash.com/${image}?auto=format&fit=crop&w=500&q=75`;
+
+img.onerror = () => {
+img.src = "https://placehold.co/500x350/eaf6ec/146c43?text=" + encodeURIComponent(name);
+};
+
+const body = document.createElement("div");
+body.className = "pbody";
+
+const title = document.createElement("h3");
+title.textContent = name;
+
+const desc = document.createElement("p");
+desc.textContent = category;
+
+const link = document.createElement("a");
+link.className = "enquire";
+link.textContent = "WhatsApp Enquiry";
+link.href = "https://wa.me/918448337843?text=" +
+encodeURIComponent("Namaste Sasta Adda, mujhe " + name + " ke baare mein jankari chahiye.");
+link.target = "_blank";
+
+body.append(title,desc,link);
+card.append(img,body);
+grid.append(card);
+
+});
+</script>
+
+</body>
+</html>
